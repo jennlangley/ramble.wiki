@@ -34,4 +34,4 @@ Ramble, a Tumblr clone, is a social networking and blogging site on which users 
 
 ## 6. Bonus
 
-* Users can view other user blogs.
+* Users can reblog other user posts.
