@@ -54,10 +54,10 @@
     * I can view the ten most recently created Posts.
       * So that I can read and interact with the thoughts of other users.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Post and its associated replies and likes.
+* As a logged in _or_ logged out user, I want to be able to view a specific Post and its associated comments and likes.
   * When I'm on the `/post/:id` page:
-    * I can view the content of the Post, as well as the associated replies and likes.
-      * So that I can read and interact with other users, and add my own thoughts replies.
+    * I can view the content of the Post, as well as the associated comments and likes.
+      * So that I can read and interact with other users, and add my own comments.
 
 ### Updating Posts
 
@@ -73,32 +73,32 @@
     * I can click "Delete" to permanently delete a Post I have created.
       * So that I can easily remove Posts I no longer want.
 
-## Replies
+## Comments
 
-### Create Replies
+### Create Comments
 
 * As a logged in user, I want to be able to Reply to Posts.
   * When I'm on the `/posts/` page:
     * I can create and submit a new Reply.
       * So that I can share my thoughts on a Post.
 
-### Viewing Replies
+### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view the Replies of any Post.
+* As a logged in _or_ logged out user, I want to be able to view the Comments of any Post.
   * When I'm on the `/posts` page:
-    * I can view all of the Replies to a Post.
+    * I can view all of the Comments to a Post.
       * So that I can read with the thoughts of other users.
 
-### Updating Replies
+### Updating Comments
 
 * As a logged in user, I want to be able to edit my Reply by clicking an Edit button associated with the Reply on the Post that Reply appears.
-  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/replies` pages:
-    * I can click "Edit" to make permanent changes to Replies I have created.
-      * So that I can fix any errors I make in my Replies.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/comments` pages:
+    * I can click "Edit" to make permanent changes to Comments I have created.
+      * So that I can fix any errors I make in my Comments.
 
-### Deleting Replies
+### Deleting Comments
 
-* As a logged in user, I want to be able to delete my Replies by clicking a Delete button associated with the Reply on the Post that Reply appears.
-  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/replies` pages:
+* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Reply on the Post that Reply appears.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/Comments` pages:
     * I can click "Delete" to permanently delete a Reply I have created.
-      * So that I can easily remove Replies I no longer want.
+      * So that I can easily remove Comments I no longer want.
