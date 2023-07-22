@@ -77,9 +77,9 @@
 
 ### Create Comments
 
-* As a logged in user, I want to be able to Reply to Posts.
+* As a logged in user, I want to be able to Comment on Posts.
   * When I'm on the `/posts/` page:
-    * I can create and submit a new Reply.
+    * I can create and submit a new Comment.
       * So that I can share my thoughts on a Post.
 
 ### Viewing Comments
@@ -91,14 +91,14 @@
 
 ### Updating Comments
 
-* As a logged in user, I want to be able to edit my Reply by clicking an Edit button associated with the Reply on the Post that Reply appears.
+* As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Comment on the Post that Comment appears.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/comments` pages:
     * I can click "Edit" to make permanent changes to Comments I have created.
       * So that I can fix any errors I make in my Comments.
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Reply on the Post that Reply appears.
+* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment on the Post that Comment appears.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/Comments` pages:
-    * I can click "Delete" to permanently delete a Reply I have created.
+    * I can click "Delete" to permanently delete a Comment I have created.
       * So that I can easily remove Comments I no longer want.
