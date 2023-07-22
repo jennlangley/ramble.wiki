@@ -34,11 +34,11 @@ Ramble uses the following API routes to dynamically update the page to create a 
 
 * A logged in user can edit their comment on a post, changing it in the list of visible comments without causing a refresh/
 
-  * `PUT /api/posts/`
+  * `PUT /api/posts/:postId/comments/:commentId`
 
 * A logged in user can delete their own comment from a post, removing it from the list of visible comments without causing a refresh/redirect.
 
-  * `DELETE /api/posts/:postId/comments`
+  * `DELETE /api/posts/:postId/comments/:commentId`
 
 ## Follows
 
