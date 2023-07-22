@@ -16,11 +16,11 @@ Ramble, a Tumblr clone, is a social networking and blogging site on which users 
 * Logged in users can edit and delete their own posts.
 * All users can view a sampling of the most recent posts.
 
-## 3. Replies
+## 3. Comments
 
-* Logged in users can post replies on posts.
-* Logged in users can edit and delete their own replies.
-* All users can view replies on posts.
+* Logged in users can post Comments on posts.
+* Logged in users can edit and delete their own Comments.
+* All users can view Comments on posts.
 
 ## 4. Follows
 
