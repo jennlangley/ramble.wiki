@@ -1,6 +1,6 @@
 # MVP List
 
-Ramble, a Tumblr clone, is a social networking and blogging site on which users can share photos, videos, text posts, and more.
+Ramble, a Tumblr clone, is a social networking and blogging site on which users can share texts posts and photos.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
