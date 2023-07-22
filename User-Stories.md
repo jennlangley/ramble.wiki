@@ -42,63 +42,93 @@
 
 ### Create Posts
 
-* As a logged in user, I want to be able to create new Posts.
+* As a logged in user, I want to be able to create new posts.
   * When I'm on the `/new-post` page:
-    * I can create and submit a new Post.
+    * I can create and submit a new post.
       * So that I can share my thoughts with my followers.
 
 ### Viewing Posts
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Posts.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent posts.
   * When I'm on the `/posts` page:
-    * I can view the ten most recently created Posts.
+    * I can view the ten most recently created posts.
       * So that I can read and interact with the thoughts of other users.
+  * When I'm on the `/users/:id/posts` page:
+    * I can view the profile and posts of any user.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Post and its associated Comments and likes.
-  * When I'm on the `/post/:id` page:
-    * I can view the content of the Post, as well as the associated Comments and likes.
-      * So that I can read and interact with other users, and add my own Comments.
+* As a logged in _or_ logged out user, I want to be able to view a specific post and its associated comments and likes.
+  * When I'm on the `/posts/:id` page:
+    * I can view the content of the post, as well as the associated comments and likes.
+      * So that I can read and interact with other users, and add my own comments.
 
 ### Updating Posts
 
-* As a logged in user, I want to be able to edit my Posts by clicking an Edit button associated with the Post anywhere that Post appears.
+* As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that post appears.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
-    * I can click "Edit" to make permanent changes to Posts I have created.
-      * So that I can fix any errors I make in my Posts.
+    * I can click "Edit" to make permanent changes to posts I have created.
+      * So that I can fix any errors I make in my posts.
 
 ### Deleting Posts
 
-* As a logged in user, I want to be able to delete my Posts by clicking a Delete button associated with the Post anywhere that Post appears.
+* As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the post anywhere that post appears.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
-    * I can click "Delete" to permanently delete a Post I have created.
-      * So that I can easily remove Posts I no longer want.
+    * I can click "Delete" to permanently delete a post I have created.
+      * So that I can easily remove posts I no longer want.
 
 ## Comments
 
 ### Create Comments
 
-* As a logged in user, I want to be able to Comment on Posts.
-  * When I'm on the `/posts/` page:
-    * I can create and submit a new Comment.
-      * So that I can share my thoughts on a Post.
+* As a logged in user, I want to be able to comment on posts.
+  * When I'm on the `/posts` or `/posts/:id`  page:
+    * I can create and submit a new comment.
+      * So that I can share my thoughts on a post.
 
 ### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view the Comments on a Post.
-  * When I'm on the `/posts` page:
-    * I can view all of the Comments on a Post.
+* As a logged in _or_ logged out user, I want to be able to view the comments on a post.
+  * When I'm on the `/posts` or `/posts/:id` page:
+    * I can view all of the comments on a post.
       * So that I can read with the thoughts of other users.
 
 ### Updating Comments
 
-* As a logged in user, I want to be able to edit my Comment by clicking an Edit button associated with the Comment on the Post that Comment appears.
+* As a logged in user, I want to be able to edit my comment by clicking an Edit button associated with the comment on the post that comment appears.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/comments` pages:
-    * I can click "Edit" to make permanent changes to Comments I have created.
-      * So that I can fix any errors I make in my Comments.
+    * I can click "Edit" to make permanent changes to comments I have created.
+      * So that I can fix any errors I make in my comments.
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comment on the Post that Comment appears.
-  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/Comments` pages:
-    * I can click "Delete" to permanently delete a Comment I have created.
-      * So that I can easily remove Comments I no longer want.
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment on the post that comment appears.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/comments` pages:
+    * I can click "Delete" to permanently delete a comment I have created.
+      * So that I can easily remove comments I no longer want.
+## Likes
+
+### Liking Posts
+
+* As a logged in user, I want to be able to like a post.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
+    * I can click a like button to like the post.
+
+### Unliking Posts
+
+* As a logged in user, I want to be able to unlike a p
+ost I have Liked.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
+    * I can click the like button again to unlike the post.
+
+
+## Follows
+
+### Following Users
+
+* As a logged in user, I want to be able to follow another User.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id` pages:
+    * I can click a follow button to follow the User.
+
+* As a logged in user, I want to be able to unfollow another User.
+  * When I'm on the `/posts`, `/posts/:id`, or `/users/:id` pages:
+    * I can click an unfollow button to unfollow the User.
+
