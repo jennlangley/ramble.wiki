@@ -104,6 +104,7 @@
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/comments` pages:
     * I can click "Delete" to permanently delete a comment I have created.
       * So that I can easily remove comments I no longer want.
+
 ## Likes
 
 ### Liking Posts
@@ -127,6 +128,8 @@ ost I have Liked.
 * As a logged in user, I want to be able to follow another User.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id` pages:
     * I can click a follow button to follow the User.
+
+### Unfollowing Users
 
 * As a logged in user, I want to be able to unfollow another User.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id` pages:
