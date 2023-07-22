@@ -54,10 +54,10 @@
     * I can view the ten most recently created Posts.
       * So that I can read and interact with the thoughts of other users.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Post and its associated comments and likes.
+* As a logged in _or_ logged out user, I want to be able to view a specific Post and its associated Comments and likes.
   * When I'm on the `/post/:id` page:
-    * I can view the content of the Post, as well as the associated comments and likes.
-      * So that I can read and interact with other users, and add my own comments.
+    * I can view the content of the Post, as well as the associated Comments and likes.
+      * So that I can read and interact with other users, and add my own Comments.
 
 ### Updating Posts
 
@@ -84,9 +84,9 @@
 
 ### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view the Comments of any Post.
+* As a logged in _or_ logged out user, I want to be able to view the Comments on a Post.
   * When I'm on the `/posts` page:
-    * I can view all of the Comments to a Post.
+    * I can view all of the Comments on a Post.
       * So that I can read with the thoughts of other users.
 
 ### Updating Comments
