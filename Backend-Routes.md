@@ -44,15 +44,15 @@ Ramble uses the following API routes to dynamically update the page to create a 
 
 * A logged in user can follow or unfollow another user with visual confirmation without causing a refresh/redirect.
 
-  * `POST /api/users/:userId/followers`
-  * `DELETE /api/users/:userId/followers`
+  * `POST /api/users/:userId/followers/`
+  * `DELETE /api/users/:userId/followers/:followerId`
 
 ## Likes
 
 * A logged in user can like or unlike a post with visible confirmation without causing a refresh/redirect.
 
-  * `POST /api/posts/:id/likes`
-  * `DELETE /api/posts/:id/likes`
+  * `POST /api/posts/:postId/likes`
+  * `DELETE /api/posts/:postId/likes/:likeId`
 
 
 
