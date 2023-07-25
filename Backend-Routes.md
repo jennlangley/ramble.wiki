@@ -49,9 +49,13 @@ Ramble uses the following API routes to dynamically update the page to create a 
 
 ## Likes
 
+* All users can view the likes visible on a post.
+
+* All users can view the list of users who have liked a post.
+
 * A logged in user can like or unlike a post with visible confirmation without causing a refresh/redirect.
 
-  * `GET /api/posts/:postId/likes
+  * `GET /api/posts/:postId/likes`
   * `POST /api/posts/:postId/likes`
   * `DELETE /api/posts/:postId/likes/:likeId`
 
