@@ -2,13 +2,14 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, unique          |
+| email           | string    | not null, indexed, unique |
+| hashed_password | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `posts`
 
