@@ -8,7 +8,7 @@
 | username    | string    | not null,                 |
 | email       | string    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## `posts`
 
@@ -19,7 +19,7 @@
 | userId      | integer   | not null, foreign key |
 | imageId     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 * `userId` references `users` table
 * `imageId` references `images` table
@@ -43,7 +43,7 @@
 | userId        | integer   | not null, foreign key |
 | postId        | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
 * `userId` references `users` table
 * `postId` references `posts` table
