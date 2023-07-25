@@ -28,11 +28,11 @@ Ramble uses the following API routes to dynamically update the page to create a 
 
   * `GET /api/posts/:postId/comments`
 
-* A logged in user can comment on a post, adding to list of visible comments without causing a refresh/redirect.
+* A logged in user can comment on a post, adding to list of visible comments.
 
   * `POST /api/posts/:postId/comments`
 
-* A logged in user can edit their comment on a post, changing it in the list of visible comments without causing a refresh/
+* A logged in user can edit their comment on a post, changing it in the list of visible comments without causing a refresh.
 
   * `PUT /api/posts/:postId/comments/:commentId`
 
