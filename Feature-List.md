@@ -18,17 +18,22 @@ Ramble, a Tumblr clone, is a social networking and blogging site on which users 
 
 ## 3. Comments
 
-* Logged in users can post comments on posts.
+* Logged in users comment on posts.
 * Logged in users can edit and delete their own comments.
 * All users can view comments on posts.
 
 ## 4. Follows
 
-* Logged in users can follow other users.
-* Logged in users can unfollow other users.
+* Logged in users can see a follow button next to users they are not following.
+* Logged in users can see an unfollow button next to users they are following.
+* Logged in users can follow and unfollow other users.
+* Logged in users can view the list of users that they are following.
+* Users can view the list of users that another user is following.
 
 ## 5. Likes
 
+* Users can view the total number of likes on a post.
+* Users can view the users who have liked the post.
 * Logged in users can like posts.
 * Logged in users can remove their like from posts.
 
