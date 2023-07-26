@@ -18,9 +18,9 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/login` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
+    * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data on the login form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -35,7 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying recent Posts.
       * So that I can easily log out to keep my information secure.
 
 ## Posts
@@ -115,8 +115,7 @@
 
 ### Unliking Posts
 
-* As a logged in user, I want to be able to unlike a p
-ost I have Liked.
+* As a logged in user, I want to be able to unlike a post that I previously Liked.
   * When I'm on the `/posts`, `/posts/:id`, or `/users/:id/posts` pages:
     * I can click the like button again to unlike the post.
 
