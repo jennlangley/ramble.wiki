@@ -56,11 +56,10 @@
 | id            | integer   | not null, primary key          |
 | userId        | integer   | not null, indexed, foreign key |
 | postId        | integer   | indexed, foreign key           |
-| commentId     | integer   | indexed, foreign key           |
 
 * `userId` references `users` table
 * `postId` references `posts` table
-* `commentId` references `comments` table
+
 
 ## `followers`
 
