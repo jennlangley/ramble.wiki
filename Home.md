@@ -1,1 +1,1 @@
-Welcome to the tumblr-clone wiki!
+Welcome to the Ramble wiki!
